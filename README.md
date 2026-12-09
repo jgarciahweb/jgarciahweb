@@ -141,42 +141,6 @@ A modern password generator focused on security, simplicity and privacy.
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=jgarciahweb&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jgarciahweb&layout=compact&theme=github_dark&hide_border=true&title_color=38BDF8" alt="Top Languages" />
-
-  <br/><br/>
-
-  <img width="75%" src="https://streak-stats.demolab.com?user=jgarciahweb&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jgarciahweb&bg_color=0d1117&color=38bdf8&line=0891b2&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-  <img src="https://github-profile-trophy.vercel.app/?username=jgarciahweb&theme=algolia&no-frame=true&no-bg=true&margin-w=10&row=1&column=5" alt="GitHub Trophies" />
-
-</div>
-
----
-
 ## 🐍 A Little More About Me
 
 ```python
